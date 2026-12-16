@@ -6,12 +6,18 @@ permalink: /jobs/
 author_profile: true
 ---
 
-### Postdoc, PhD, and Internship Positions
+### Postdoctoral, PhD, and Internship Positions
 
-* <b> Post-doc (2026, 18 months)</b>
-<br> An 18-month postdoctoral position is available in the area of machine learning, with a strong emphasis on federated and distributed learning. The ideal candidate will have expertise in machine learning, graph-based methods, and optimization. The research will focus on developing advanced algorithms and models for scalable, privacy-preserving, and decentralized learning systems.
+* **Postdoctoral Position (2026, 18 months)**
+  <br> An 18-month postdoctoral position is available in the
+  area of machine learning, with a strong emphasis on federated
+  and distributed learning. The ideal candidate will have
+  expertise in machine learning, graph-based methods, and
+  optimization. The research will focus on developing advanced
+  algorithms and models for scalable, privacy-preserving,
+  and decentralized learning systems.
 
- **Internships 2026**
+* **Internships 2026**
   <br> I offer several six-month internships in the areas of
   machine learning, blockchain, AI-based workload scheduling,
   and game theory. If you are interested, please send me your
@@ -23,6 +29,5 @@ author_profile: true
       from game theory, optimization, and economics.
       The student will investigate the economic incentives and
       strategic behavior of market participants.
-      More details about this internship are available [PDF File](files/Internship_M2-Defi-AMM.pdf).
-
-
+      More details about this internship are available in the
+      [internship description (PDF)]({{ site.baseurl }}/files/Internship_M2-Defi-AMM.pdf).
