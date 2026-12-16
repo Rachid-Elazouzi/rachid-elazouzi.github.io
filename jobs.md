@@ -30,4 +30,4 @@ author_profile: true
       The student will investigate the economic incentives and
       strategic behavior of market participants.
       More details about this internship are available in the
-      [internship description (PDF)] (files/Internship_M2-Defi-AMM.pdf).
+     <br> [PDF File](files/XXX.pdf)
